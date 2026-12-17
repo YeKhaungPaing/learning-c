@@ -29,6 +29,7 @@ int main(void) {
 }
 */
 
+/*
 #include <stdio.h>
 
 int money(int a, int b){
@@ -49,3 +50,55 @@ int main(void){
     printf("The total remaining money owed is %d", total);
     return 0;
 }
+*/
+
+#include <stdio.h>
+
+void printing_length(int length){
+    for (int i = 0; i < length; i++){
+        printf("=");
+    }
+    printf("\n");
+}
+
+
+
+
+void greet(void){
+    printf("Welcome to me shop guys\n");
+}
+
+
+
+
+int money (int a, int b){
+    return a * b;
+}
+
+int main(void){
+    
+    int price;
+    printf("Enter price: ");
+    scanf("%d", &price);
+
+    int quantity;
+    printf("Enter quantity: ");
+    scanf("%d", &quantity);
+
+
+    
+    printf("\n");
+
+    int total = money(price, quantity);
+    printing_length(20);
+    greet();
+    printf("The total is %d\n", total);
+    printing_length(20);
+
+
+    
+
+
+    return 0;
+}
+
